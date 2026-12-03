@@ -15,12 +15,12 @@ export interface LiveGuideUpdate {
 
 export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
   "costa-rica": {
-    "checkedAt": "2026-12-01T23:54:43.953Z",
+    "checkedAt": "2026-12-03T05:04:34.206Z",
     "sourceFingerprints": {
       "es-maec": "a0b7754230af48be591124dfdf9e9690230840a2da350d90114808583393ef64",
-      "uk-fcdo": "8dd11b373460c0662fc59f88552dcb6e0a8731dc073c6397f4ddb9d69fea87e6",
-      "mopt": "7d166ff969ebec5cf7e992748f1b90cf5c1f386f0f6ae8bfe87befbb93ba182a",
-      "imn": "a2211b771b421074ff284abeb47409951107e3c47e86e04600ac302bc8e65812"
+      "uk-fcdo": "5857142d633993f9581cc711b0893b63260624e2b2be295c38d76a40d624272a",
+      "mopt": "a9fa2011d206a992bac6ef4cb0c4c60dd2a08ca7956aecaf8c376565f78643d9",
+      "imn": "a1f8db57ec7583e0582d1c5481c21815c22ebfee7671a8fcb153a4d3f403d112"
     },
     "sourceAlerts": {
       "es-maec": [
@@ -41,6 +41,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         }
       ],
       "uk-fcdo": [],
+      "mopt": [],
       "imn": []
     },
     "alerts": [
@@ -61,32 +62,33 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
       }
     ],
     "sourceFailures": [
+      "es-maec: HTTP 503",
       "us-state: HTTP 403",
       "cne: HTTP 403"
     ]
   },
   "sudafrica": {
-    "checkedAt": "2026-12-01T23:54:43.953Z",
+    "checkedAt": "2026-12-03T05:04:34.206Z",
     "sourceFingerprints": {
       "es-maec": "dc846011c31516d29a2c6c7abc90e26a68b1e734d3b430f67d020f1f96335c0f",
-      "uk-fcdo": "8cdeb2ef8c537a7433a28d8987b62f20218d0bf0aa15d072db030835568fafd9",
-      "gov-sa": "45fe1aed455f8ce683f8a046b9d6a89d0739769c94fba25d11a8271b2dbe6974"
+      "uk-fcdo": "01e5a1f56272bb8e91331c6268bdf89775f10efa91175b824ced43b481180fcf",
+      "gov-sa": "798568de67156a18d9b7755dd06dc7c992593f4ddff1e9de1f67e2b66df19651"
     },
     "sourceAlerts": {
-      "es-maec": [],
       "uk-fcdo": [],
       "gov-sa": []
     },
     "alerts": [],
     "sourceFailures": [
+      "es-maec: HTTP 504",
       "us-state: HTTP 403"
     ]
   },
   "jordania": {
-    "checkedAt": "2026-12-01T23:54:43.953Z",
+    "checkedAt": "2026-12-03T05:04:34.206Z",
     "sourceFingerprints": {
-      "es-maec": "1b643330c6624db4c3efb4f33a5ea032e9a5674df4e2bbbd0b4a049ff884e45d",
-      "uk-fcdo": "f6371aa4b5f9f3d517eb7a92b2ac73e1994d2e527aba36fd7d77aff656561fd5"
+      "es-maec": "074e39369eef6ae2055efdee352b9f755f4d50e9e49d65d4a3e37b2c26ecc6a2",
+      "uk-fcdo": "a7ec05628d5998577557228440952b1ed940c3741675010fb3d506f776ddd620"
     },
     "sourceAlerts": {
       "es-maec": [],
@@ -98,16 +100,16 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     ]
   },
   "grecia": {
-    "checkedAt": "2026-12-01T23:54:43.953Z",
+    "checkedAt": "2026-12-03T05:04:34.206Z",
     "sourceFingerprints": {
-      "es-maec": "cee67af63db062573dbf9cc01401256e4244be3b7e99cadb06a299cc4f27332f",
-      "uk-fcdo": "c4b2bd2103ee8b17ec6a8bb5220d36102c940d86a65b9b2ed9bf0372df7080fd"
+      "es-maec": "005a3971fc4eb33ec8a29c703ac7e5a562e074ffb1652ee4fdc198d41d824d0d",
+      "uk-fcdo": "ca5d77e323269fb1d5a9b10fe35f4ca77de23a969eb69d11f1de6a7e2a5a4769"
     },
     "sourceAlerts": {
       "es-maec": [
         {
           "id": "live-f50f63f4aea5f407",
-          "date": "2026-12-01",
+          "date": "2026-12-03",
           "type": "carretera",
           "severity": "high",
           "title": "Carretera — información detectada",
@@ -116,13 +118,13 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
           "sourceLabel": "España — Recomendaciones de viaje (ES)",
           "sourceType": "official",
           "active": true,
-          "checkedAt": "2026-12-01T23:54:43.953Z",
+          "checkedAt": "2026-12-03T05:04:34.206Z",
           "affectedAreas": [],
           "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
         },
         {
           "id": "live-97b180b4ede9a642",
-          "date": "2026-12-01",
+          "date": "2026-12-03",
           "type": "transporte",
           "severity": "high",
           "title": "Transporte — información detectada",
@@ -131,7 +133,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
           "sourceLabel": "España — Recomendaciones de viaje (ES)",
           "sourceType": "official",
           "active": true,
-          "checkedAt": "2026-12-01T23:54:43.953Z",
+          "checkedAt": "2026-12-03T05:04:34.206Z",
           "affectedAreas": [],
           "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
         }
@@ -141,7 +143,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     "alerts": [
       {
         "id": "live-f50f63f4aea5f407",
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "type": "carretera",
         "severity": "high",
         "title": "Carretera — información detectada",
@@ -150,13 +152,13 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         "sourceLabel": "España — Recomendaciones de viaje (ES)",
         "sourceType": "official",
         "active": true,
-        "checkedAt": "2026-12-01T23:54:43.953Z",
+        "checkedAt": "2026-12-03T05:04:34.206Z",
         "affectedAreas": [],
         "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
       },
       {
         "id": "live-97b180b4ede9a642",
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "type": "transporte",
         "severity": "high",
         "title": "Transporte — información detectada",
@@ -165,7 +167,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         "sourceLabel": "España — Recomendaciones de viaje (ES)",
         "sourceType": "official",
         "active": true,
-        "checkedAt": "2026-12-01T23:54:43.953Z",
+        "checkedAt": "2026-12-03T05:04:34.206Z",
         "affectedAreas": [],
         "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
       }
