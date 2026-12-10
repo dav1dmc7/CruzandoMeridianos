@@ -15,12 +15,12 @@ export interface LiveGuideUpdate {
 
 export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
   "costa-rica": {
-    "checkedAt": "2026-12-09T18:59:23.713Z",
+    "checkedAt": "2026-12-10T20:54:57.686Z",
     "sourceFingerprints": {
       "es-maec": "bc2f425284d0676850f06f787c77d8d73268835625747388f4f6984aca06abb5",
-      "uk-fcdo": "f629b2c44e39353818baea97409842099a896f329df1ad07c0b5e3d57085485b",
-      "mopt": "fb9205971e41bb4ff632a9794d640fd2cfb67e756a57c499055c2636c199915f",
-      "imn": "7e2463de12042d14d45e2c393794e60da3a9a960f5439e1a282283c8c467b314"
+      "uk-fcdo": "a353798c79afb12b385241d394b41feddacb73d26ab31666a5573e0d0e87364a",
+      "mopt": "1b185d742978dd5b2cbea4a67609a9067d299474a7ba12aeaf2ba584075c488b",
+      "imn": "ed2fa720858f441707fd432f1eb903194023b7f0525cc082a82d45cb090768d3"
     },
     "sourceAlerts": {
       "es-maec": [
@@ -41,6 +41,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         }
       ],
       "uk-fcdo": [],
+      "mopt": [],
       "imn": []
     },
     "alerts": [
@@ -61,16 +62,17 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
       }
     ],
     "sourceFailures": [
+      "es-maec: HTTP 504",
       "us-state: HTTP 403",
       "cne: HTTP 403"
     ]
   },
   "sudafrica": {
-    "checkedAt": "2026-12-09T18:59:23.713Z",
+    "checkedAt": "2026-12-10T20:54:57.686Z",
     "sourceFingerprints": {
-      "es-maec": "6b069220af71438ad9277897c2ef7fe9a54d3fa26a2b8e52f2f7cd6dfd3c9f36",
-      "uk-fcdo": "4878602da490e09ca34258c73f8828c739ecf1131f8775a8e735f2acee075a0f",
-      "gov-sa": "4e9b3e37f8642395e2fc242cf9b7ae19b7ee4cb4d41c2e1b9459aec1708456e2"
+      "es-maec": "2e8acc64ad078195a195b6a377fc60d8343b978ca9e30a40c9d748ab1c135d11",
+      "uk-fcdo": "17303f79f9f07c59a1b840bb8ac691c710625170bb3c034b26f0a128e33fb0cc",
+      "gov-sa": "8ba1c8602cc5435f2ebed38be19b4b76419656566b8d92e453739d55b1cc9f35"
     },
     "sourceAlerts": {
       "es-maec": [],
@@ -83,10 +85,10 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     ]
   },
   "jordania": {
-    "checkedAt": "2026-12-09T18:59:23.713Z",
+    "checkedAt": "2026-12-10T20:54:57.686Z",
     "sourceFingerprints": {
-      "es-maec": "dbaaceab71ec9d7f6a5b91a7c18b97cd498907ee2986ef4abf5c59ee55e73696",
-      "uk-fcdo": "45498ec1e9d959e6b357b3d917f31380d46b2fd7873d322f925125097a7231c3"
+      "es-maec": "8c09a4a435df0748e5585ce9ba706054e4f0a37117f29085e8cfeba2a6b18a92",
+      "uk-fcdo": "d2987992525d556b6b963d72d3125bd9432da674080316bb90d64f89fac91690"
     },
     "sourceAlerts": {
       "es-maec": [],
@@ -98,10 +100,10 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     ]
   },
   "grecia": {
-    "checkedAt": "2026-12-09T18:59:23.713Z",
+    "checkedAt": "2026-12-10T20:54:57.686Z",
     "sourceFingerprints": {
       "es-maec": "d169d96ac3240936c52cdacc9fd6285acb4183aad8d24800bc479fe820843aa6",
-      "uk-fcdo": "fefa2b895405271d29c08c092cc8e2964d620a88a91098b35d2f9f94a786df1f"
+      "uk-fcdo": "c3b49109bce6e623b6116a2cca0032b3baea63396d0b476105c0d58c08b15875"
     },
     "sourceAlerts": {
       "es-maec": [
@@ -171,6 +173,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
       }
     ],
     "sourceFailures": [
+      "es-maec: HTTP 504",
       "us-state: HTTP 403"
     ]
   }
