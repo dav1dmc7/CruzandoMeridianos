@@ -15,12 +15,12 @@ export interface LiveGuideUpdate {
 
 export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
   "costa-rica": {
-    "checkedAt": "2026-12-13T19:57:48.994Z",
+    "checkedAt": "2026-12-14T22:43:45.959Z",
     "sourceFingerprints": {
       "es-maec": "09d4c08a497bb563323e14e0983146481a9a536636e1d93758f33372c65d2d2c",
-      "uk-fcdo": "aee0ab6bc4e3dfdfe8525bd5c90f56056cd299cf55f82662e9d32c2fb435083f",
-      "mopt": "0188a5c5acf69f4fa8bc070e904db9c9202fde77a2e92fe40bd207f936adf4d8",
-      "imn": "ecab1515e93215534fd550d2c62db28e7c2178caf9c0715b3eeaca0498851770"
+      "uk-fcdo": "8c4889d3d2b2fa404c39007d10507030f1eeb4f10f247dc6770003be89979cd2",
+      "mopt": "68c12e430b18e972065d46945cd723fa857f4fa84186f25feb2e46c96992497c",
+      "imn": "4f341271bcc830d1030946124902936294d484e404e0c4d75c56b4b2919491b5"
     },
     "sourceAlerts": {
       "es-maec": [
@@ -41,6 +41,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         }
       ],
       "uk-fcdo": [],
+      "mopt": [],
       "imn": []
     },
     "alerts": [
@@ -61,16 +62,17 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
       }
     ],
     "sourceFailures": [
+      "es-maec: HTTP 403",
       "us-state: HTTP 403",
       "cne: HTTP 403"
     ]
   },
   "sudafrica": {
-    "checkedAt": "2026-12-13T19:57:48.994Z",
+    "checkedAt": "2026-12-14T22:43:45.959Z",
     "sourceFingerprints": {
       "es-maec": "149e62d0f8ac0681080b2ac74dc81e82c5f74cef6fb9823852a47a5458391dc1",
-      "uk-fcdo": "c9a505949d66d0db88ff787f085323abea7006738812026fa0ac821b69e1bd01",
-      "gov-sa": "1c4f5c935ee650494650f4940d8e6c12143efe96343a17f3e3483b03c7e0eed4"
+      "uk-fcdo": "8f74d6078a1e4576b5b86dfa221fe0ce8c0fb3f3387355a17c6ea6e2b7e2fb10",
+      "gov-sa": "753ae32089da7c9874ad688ace3bdba95e0a4b0d4da15672f871dff4271e5031"
     },
     "sourceAlerts": {
       "uk-fcdo": [],
@@ -78,21 +80,21 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     },
     "alerts": [],
     "sourceFailures": [
-      "es-maec: HTTP 504",
+      "es-maec: HTTP 403",
       "us-state: HTTP 403"
     ]
   },
   "jordania": {
-    "checkedAt": "2026-12-13T19:57:48.994Z",
+    "checkedAt": "2026-12-14T22:43:45.959Z",
     "sourceFingerprints": {
-      "es-maec": "df82c1aaa1a9f24e18c2978b10fec646d6a1067ac63cc1a06da62b1096b0d602",
-      "uk-fcdo": "779ecc5f9ecf68c5f6da00dccccf72eaf6b1fa53d4679315fa201cc9cd037d1d"
+      "es-maec": "4ed4fa8ad40fb87bea99b1806eba76ea252d1c12dfe8fa4cc34619ce794ed23c",
+      "uk-fcdo": "10512b79ce572ca863078505b54f101caa538dd7d89ea6cfd9a72a2f4d122a30"
     },
     "sourceAlerts": {
       "es-maec": [
         {
           "id": "live-97e01335100e4c22",
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "type": "transporte",
           "severity": "high",
           "title": "Transporte — información detectada",
@@ -101,7 +103,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
           "sourceLabel": "España — Recomendaciones de viaje (ES)",
           "sourceType": "official",
           "active": true,
-          "checkedAt": "2026-12-13T19:57:48.994Z",
+          "checkedAt": "2026-12-14T22:43:45.959Z",
           "affectedAreas": [],
           "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
         }
@@ -111,7 +113,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     "alerts": [
       {
         "id": "live-97e01335100e4c22",
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "type": "transporte",
         "severity": "high",
         "title": "Transporte — información detectada",
@@ -120,7 +122,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         "sourceLabel": "España — Recomendaciones de viaje (ES)",
         "sourceType": "official",
         "active": true,
-        "checkedAt": "2026-12-13T19:57:48.994Z",
+        "checkedAt": "2026-12-14T22:43:45.959Z",
         "affectedAreas": [],
         "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
       }
@@ -130,10 +132,10 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     ]
   },
   "grecia": {
-    "checkedAt": "2026-12-13T19:57:48.994Z",
+    "checkedAt": "2026-12-14T22:43:45.959Z",
     "sourceFingerprints": {
       "es-maec": "9da5b5af98ff6066f9b9d5298c4f5932d30c74797488c27eea0f2bcfc9599857",
-      "uk-fcdo": "7bd50e73858d75d911ca6c85f4fb04eedfc0f6ce9b9ad192ea408552085c1029"
+      "uk-fcdo": "8a2cb94c876c861e83e954c6b3a6e39cd5bb8bcbbaa3bf48a645b4dba144e8ff"
     },
     "sourceAlerts": {
       "es-maec": [
@@ -203,6 +205,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
       }
     ],
     "sourceFailures": [
+      "es-maec: HTTP 403",
       "us-state: HTTP 403"
     ]
   }
