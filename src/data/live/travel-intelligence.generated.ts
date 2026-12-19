@@ -15,18 +15,18 @@ export interface LiveGuideUpdate {
 
 export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
   "costa-rica": {
-    "checkedAt": "2026-12-18T11:21:45.194Z",
+    "checkedAt": "2026-12-19T10:48:04.601Z",
     "sourceFingerprints": {
-      "es-maec": "55e9e98181bbfb0cd3cdac82134b12983102859ce30ec12ed1a558e9a09d8d4c",
-      "uk-fcdo": "69b4339bd8a4fcb53dc3a813aa8b26c7768c0924745d3d736a35b23de9d9efdc",
+      "es-maec": "412091eae44a57b1f982977935db66618780ff1ededa1684289c4816370c1246",
+      "uk-fcdo": "0dbccc50b60970fcbded2130c8687393d10abbc1f813cc508e45d8a1b1b9d456",
       "mopt": "21a4dfc29fc170711c539702815debd2dd68014d309dcb9f70fd0feea6ba73ee",
-      "imn": "1a49c4319643cabbad567a79cee6e965c9927016c74736fa2467068bd6f1e4d9"
+      "imn": "93a877aabde46ed33baa1c3dd5bfeb2dcb064f743985033d0ea4332bfaabce35"
     },
     "sourceAlerts": {
       "es-maec": [
         {
           "id": "live-0f617f2aad7c2995",
-          "date": "2026-12-17",
+          "date": "2026-12-19",
           "type": "carretera",
           "severity": "high",
           "title": "Carretera — información detectada",
@@ -35,19 +35,18 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
           "sourceLabel": "España — Recomendaciones de viaje (ES)",
           "sourceType": "official",
           "active": true,
-          "checkedAt": "2026-12-17T11:42:15.304Z",
+          "checkedAt": "2026-12-19T10:48:04.601Z",
           "affectedAreas": [],
           "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
         }
       ],
       "uk-fcdo": [],
-      "mopt": [],
       "imn": []
     },
     "alerts": [
       {
         "id": "live-0f617f2aad7c2995",
-        "date": "2026-12-17",
+        "date": "2026-12-19",
         "type": "carretera",
         "severity": "high",
         "title": "Carretera — información detectada",
@@ -56,23 +55,22 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         "sourceLabel": "España — Recomendaciones de viaje (ES)",
         "sourceType": "official",
         "active": true,
-        "checkedAt": "2026-12-17T11:42:15.304Z",
+        "checkedAt": "2026-12-19T10:48:04.601Z",
         "affectedAreas": [],
         "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
       }
     ],
     "sourceFailures": [
-      "es-maec: HTTP 504",
       "us-state: HTTP 403",
       "cne: HTTP 403"
     ]
   },
   "sudafrica": {
-    "checkedAt": "2026-12-18T11:21:45.194Z",
+    "checkedAt": "2026-12-19T10:48:04.601Z",
     "sourceFingerprints": {
-      "es-maec": "ddd3f8008dc2d5c7dfded84a1e9b5e9becc544160fc765788221bd92eb5c640a",
-      "uk-fcdo": "d0cd1a54b801b1bb4f1c5f79020996cca4aa64f23f08da306e7b58d5b0377440",
-      "gov-sa": "aef8b3b4170d7a5053e83598880885e58485aa3de898b7fb31fdd20edab1e794"
+      "es-maec": "3da5ce28f69f6225ef5b2a316fcf13233ff3918d35b8c44623b0280a42a8038e",
+      "uk-fcdo": "2ed450c5f302bbd22b6d837f49ec7d5fed0aec76bc7ace586900d963cf79b3a7",
+      "gov-sa": "f53d0f40ec61b93cad236f2f4da0247e015606f7ae501ae783f5f4f3ca692809"
     },
     "sourceAlerts": {
       "es-maec": [],
@@ -85,10 +83,10 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     ]
   },
   "jordania": {
-    "checkedAt": "2026-12-18T11:21:45.194Z",
+    "checkedAt": "2026-12-19T10:48:04.601Z",
     "sourceFingerprints": {
       "es-maec": "caea41df1eb6f3286e3c63446d6d3f5a11e9c32cfe671bc0ef2b5fd12117ab0b",
-      "uk-fcdo": "b8212ec3f186264ebff04f00e8cf94aad394a4bff920ca6370b2c6fb75744315"
+      "uk-fcdo": "3a2fcdf1f3f346c1e45319eb6b6860f12d46717539a190e32e606f43411291e3"
     },
     "sourceAlerts": {
       "es-maec": [
@@ -128,14 +126,15 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
       }
     ],
     "sourceFailures": [
+      "es-maec: HTTP 504",
       "us-state: HTTP 403"
     ]
   },
   "grecia": {
-    "checkedAt": "2026-12-18T11:21:45.194Z",
+    "checkedAt": "2026-12-19T10:48:04.601Z",
     "sourceFingerprints": {
       "es-maec": "1b15b6f6b264955ea599c8d89495d237de5aaf421d30e9c00ea9a274b7981071",
-      "uk-fcdo": "d7e570f2f90308df4bb5988043f7d421f3e2fffa847de60659f2317178d21148"
+      "uk-fcdo": "da9d79d06d1477430bfecc822e2b979986dd53e563f4fa6b4f0fbbbfa411a397"
     },
     "sourceAlerts": {
       "es-maec": [
@@ -205,6 +204,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
       }
     ],
     "sourceFailures": [
+      "es-maec: HTTP 504",
       "us-state: HTTP 403"
     ]
   }
