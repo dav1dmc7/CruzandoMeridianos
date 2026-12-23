@@ -15,18 +15,18 @@ export interface LiveGuideUpdate {
 
 export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
   "costa-rica": {
-    "checkedAt": "2026-12-22T12:43:42.630Z",
+    "checkedAt": "2026-12-23T12:21:14.018Z",
     "sourceFingerprints": {
-      "es-maec": "0e50b5dc3e1b6b2b4a6b526d08d81560f3e60b7202d03981c9ec871bf07b35d7",
-      "uk-fcdo": "d6a2668580a3b62d40c6a0c87b2a394de4b9b1920cc394a303b5abbc106e1a9c",
+      "es-maec": "49607e08a0789fbe087a795efc9f76d16201182d9bca0fcf2f65d6744cfa355d",
+      "uk-fcdo": "ddbc902294091caf0586d6ef5d3d52890cd4678980489a17f6051ba996b79430",
       "mopt": "cfe18b3de5831fedb0216490af30f8c099bb92773506fc8c2fda9ddf99cbe339",
-      "imn": "a48e208d3ae2eed3fe243a908870688a5aa7fb0dd35de92eed36910ec4f942a0"
+      "imn": "ee3e454f78c58e67afb3e3e153e689732ee6d5ec5ef71f9855a5a11ea1cbf0c7"
     },
     "sourceAlerts": {
       "es-maec": [
         {
           "id": "live-0f617f2aad7c2995",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "type": "carretera",
           "severity": "high",
           "title": "Carretera — información detectada",
@@ -35,19 +35,18 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
           "sourceLabel": "España — Recomendaciones de viaje (ES)",
           "sourceType": "official",
           "active": true,
-          "checkedAt": "2026-12-22T12:43:42.630Z",
+          "checkedAt": "2026-12-23T12:21:14.018Z",
           "affectedAreas": [],
           "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
         }
       ],
       "uk-fcdo": [],
-      "mopt": [],
       "imn": []
     },
     "alerts": [
       {
         "id": "live-0f617f2aad7c2995",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "type": "carretera",
         "severity": "high",
         "title": "Carretera — información detectada",
@@ -56,7 +55,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         "sourceLabel": "España — Recomendaciones de viaje (ES)",
         "sourceType": "official",
         "active": true,
-        "checkedAt": "2026-12-22T12:43:42.630Z",
+        "checkedAt": "2026-12-23T12:21:14.018Z",
         "affectedAreas": [],
         "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
       }
@@ -67,11 +66,11 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     ]
   },
   "sudafrica": {
-    "checkedAt": "2026-12-22T12:43:42.630Z",
+    "checkedAt": "2026-12-23T12:21:14.018Z",
     "sourceFingerprints": {
-      "es-maec": "d61e479da8a2dc6a2a85c3e0563281f0a1d979f05f8583e3695a45a7b1ea299c",
-      "uk-fcdo": "503e073d18e74305b91bd4511b7035ae0d1259c0e5a7fc1954a06803e8fc7a19",
-      "gov-sa": "cc28206f4e2c8ad610a9efd9f12dd45f2a003ac571686262d0387c2fa787f652"
+      "es-maec": "e9917d102cac4e60c95b233c622d9f0889b08c8cc3fe06280b34ef54b795f48d",
+      "uk-fcdo": "e1da0e844fadd2b42ef717e42f0c29c1eeba0400a8c280c79b3a63af7dcf4fcf",
+      "gov-sa": "0494864f9f8f6468de1b443adbf3ee749a5d8adcc56ceb28f7a0325384159eba"
     },
     "sourceAlerts": {
       "es-maec": [],
@@ -84,16 +83,16 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     ]
   },
   "jordania": {
-    "checkedAt": "2026-12-22T12:43:42.630Z",
+    "checkedAt": "2026-12-23T12:21:14.018Z",
     "sourceFingerprints": {
-      "es-maec": "e937a6874475b27c37cf26bdcbf5b3d8feabd70b32ee6a25fd4c7613efe316f3",
-      "uk-fcdo": "e2e4703d39ff14668499cccdb066402b763ccae1aeb9b1b19750e17ee9156007"
+      "es-maec": "da8be15463719afa1aa133d942a30b106c7677943f3b62d4c07871cf111edc52",
+      "uk-fcdo": "ca72e476a49a3da397383551580e7bed8a2fa08a4c86601cddbe051ece71f7b6"
     },
     "sourceAlerts": {
       "es-maec": [
         {
           "id": "live-97e01335100e4c22",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "type": "transporte",
           "severity": "high",
           "title": "Transporte — información detectada",
@@ -102,7 +101,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
           "sourceLabel": "España — Recomendaciones de viaje (ES)",
           "sourceType": "official",
           "active": true,
-          "checkedAt": "2026-12-22T12:43:42.630Z",
+          "checkedAt": "2026-12-23T12:21:14.018Z",
           "affectedAreas": [],
           "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
         }
@@ -112,7 +111,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     "alerts": [
       {
         "id": "live-97e01335100e4c22",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "type": "transporte",
         "severity": "high",
         "title": "Transporte — información detectada",
@@ -121,7 +120,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         "sourceLabel": "España — Recomendaciones de viaje (ES)",
         "sourceType": "official",
         "active": true,
-        "checkedAt": "2026-12-22T12:43:42.630Z",
+        "checkedAt": "2026-12-23T12:21:14.018Z",
         "affectedAreas": [],
         "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
       }
@@ -131,16 +130,16 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     ]
   },
   "grecia": {
-    "checkedAt": "2026-12-22T12:43:42.630Z",
+    "checkedAt": "2026-12-23T12:21:14.018Z",
     "sourceFingerprints": {
-      "es-maec": "6375d7e6f3dcacdeb1f85723d2159e867bd1bf7468e24f4f2c421849b6e63bfb",
-      "uk-fcdo": "049b20052c36e739925c6ba0251c4169b8d61051c587fd45d539e46dfdb47c40"
+      "es-maec": "8a0aa7d64e24530d4db9b462638418f49fe9a85ca2d28b0864956eb1b423cb59",
+      "uk-fcdo": "3fbbbef2db42000180dce6eea5a76c100d52a5863a23f3e94aad40df5dbd67d8"
     },
     "sourceAlerts": {
       "es-maec": [
         {
           "id": "live-f50f63f4aea5f407",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "type": "carretera",
           "severity": "high",
           "title": "Carretera — información detectada",
@@ -149,13 +148,13 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
           "sourceLabel": "España — Recomendaciones de viaje (ES)",
           "sourceType": "official",
           "active": true,
-          "checkedAt": "2026-12-22T12:43:42.630Z",
+          "checkedAt": "2026-12-23T12:21:14.018Z",
           "affectedAreas": [],
           "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
         },
         {
           "id": "live-97b180b4ede9a642",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "type": "transporte",
           "severity": "high",
           "title": "Transporte — información detectada",
@@ -164,7 +163,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
           "sourceLabel": "España — Recomendaciones de viaje (ES)",
           "sourceType": "official",
           "active": true,
-          "checkedAt": "2026-12-22T12:43:42.630Z",
+          "checkedAt": "2026-12-23T12:21:14.018Z",
           "affectedAreas": [],
           "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
         }
@@ -174,7 +173,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
     "alerts": [
       {
         "id": "live-f50f63f4aea5f407",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "type": "carretera",
         "severity": "high",
         "title": "Carretera — información detectada",
@@ -183,13 +182,13 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         "sourceLabel": "España — Recomendaciones de viaje (ES)",
         "sourceType": "official",
         "active": true,
-        "checkedAt": "2026-12-22T12:43:42.630Z",
+        "checkedAt": "2026-12-23T12:21:14.018Z",
         "affectedAreas": [],
         "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
       },
       {
         "id": "live-97b180b4ede9a642",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "type": "transporte",
         "severity": "high",
         "title": "Transporte — información detectada",
@@ -198,7 +197,7 @@ export const liveGuideUpdates: Record<string, LiveGuideUpdate> = {
         "sourceLabel": "España — Recomendaciones de viaje (ES)",
         "sourceType": "official",
         "active": true,
-        "checkedAt": "2026-12-22T12:43:42.630Z",
+        "checkedAt": "2026-12-23T12:21:14.018Z",
         "affectedAreas": [],
         "travelerAction": "Consulta la fuente oficial y comprueba cómo afecta a tu ruta antes de desplazarte."
       }
